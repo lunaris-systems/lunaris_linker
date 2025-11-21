@@ -1,0 +1,9 @@
+[package]
+name = "lunaris_linker"
+version = "0.0.1"
+authors.workspace = true
+edition.workspace = true
+description = "Plugin linker for Lunaris"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
